@@ -6,4 +6,4 @@ An offline password manager that generates unique passwords per user site and sa
 The user can choose to generate a random password or decide to type in their own password.
 Once they take accept to save the password found on the password field, it stores the password to the password file.
 
-![image showing the how the code and the functioning of the password manager looks like.](https://twitter.com/pc_drills/status/1562909665587253249/photo/1)
+![image shows how the application looks like](https://pbs.twimg.com/media/FbCSDqUWQAAZScb?format=jpg&name=large)
